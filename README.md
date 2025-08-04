@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm Priscilla 👋🏽
 
-<!--
-**Priscillagit/Priscillagit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩🏽‍💻 Software Engineer in training | Frontend Developer | Open Source Enthusiast  
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on a **Real Estate Website** and a **School Management System**  
+- 🌱 I’m improving my skills in **JavaScript, Python, and Git**  
+- 🎓 Starting a **Computer Science degree @ University of the People**  
+- 👯 I’m looking to collaborate on **open source projects**  
+- 💬 Ask me about **web development, documentation, and self-learning in tech**  
+- 📫 Reach me at **Priscilladankwa98@gmail.com** | [Credly Profile](https://www.credly.com/users/priscilla-dankwa)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📚 Certifications (Coursera)
+- Google IT Support Professional Certificate  
+- IBM Data Analytics with Excel and R  
+- Meta Front-End Developer Professional Certificate  
+- IBM Cybersecurity Analyst Professional Certificate  
+- IBM Data Engineering Professional Certificate  
+
+---
+
+🌟 *“Building tech for a better future, one commit at a time.”*
+
