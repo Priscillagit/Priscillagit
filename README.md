@@ -16,7 +16,8 @@
 - IBM Data Analytics with Excel and R  
 - Meta Front-End Developer Professional Certificate  
 - IBM Cybersecurity Analyst Professional Certificate  
-- IBM Data Engineering Professional Certificate  
+- IBM Data Engineering Professional Certificate
+- Google Cloud Cybersecurity
 
 ---
 
