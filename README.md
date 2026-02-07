@@ -1,12 +1,11 @@
 # Hi there, I'm Priscilla 👋🏽
 
-👩🏽‍💻 Software Engineer in training | Frontend Developer | Open Source Enthusiast  
+👩🏽‍💻 Software Engineer in training | AI Enthusiast | Open Source Enthusiast  
 
 - 🔭 I’m currently working on a **Real Estate Website** and a **School Management System**  
-- 🌱 I’m improving my skills in **JavaScript, Python, and Git**  
+- 🌱 I’m improving my skills in **JavaScript,Java, React, C++ Python, and Git**  
 - 🎓 Starting a **Computer Science degree @ University of the People**  
-- 👯 I’m looking to collaborate on **open source projects**  
-- 💬 Ask me about **web development, documentation, and self-learning in tech**  
+- 👯 I’m looking to collaborate on **open source projects**   
 - 📫 Reach me at **Priscilladankwa98@gmail.com** | [Credly Profile](https://www.credly.com/users/priscilla-dankwa)
 
 ---
